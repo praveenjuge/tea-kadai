@@ -230,6 +230,7 @@ jobs:
             echo "- **Mac** (Intel and Apple Silicon): \`TeaKadai-macOS.zip\`. Unzip and open Tea Kadai. The first time, macOS blocks it: open System Settings → Privacy & Security and click **Open Anyway**."
             echo "- **Windows**: \`TeaKadai-Windows.exe\`. If Windows SmartScreen appears, click **More info → Run anyway**."
             echo "- **Linux**: \`TeaKadai-Linux.tar.gz\`. Extract and run \`TeaKadai-Linux.x86_64\`."
+            echo "- **Mac App Store**: [Tea Kadai: Chennai Chai](https://apps.apple.com/app/tea-kadai-chennai-chai/id6834836627). The App Store updates it once Apple approves this version."
             echo
             echo "## Changes"
             echo

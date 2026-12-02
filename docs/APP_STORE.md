@@ -1,5 +1,7 @@
 # Putting Tea Kadai on the Mac App Store
 
+Tea Kadai is live on the Mac App Store as [Tea Kadai: Chennai Chai](https://apps.apple.com/app/tea-kadai-chennai-chai/id6834836627).
+
 The App Store build is made on your Mac (Apple's packaging needs Xcode), from the `macOS App Store` export preset, by `tools/build_app_store.sh`. It differs from the GitHub build in three ways:
 
 - It runs in Apple's sandbox. Its save lives in the app's container, and share cards save to **Downloads**, since sandboxed apps can't write to the Desktop. (Godot's Pictures option writes an entitlement key Apple rejects, so Downloads it is.)
