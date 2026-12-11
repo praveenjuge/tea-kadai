@@ -15,7 +15,7 @@ A sandboxed test build of this preset has been run on this Mac and plays normall
 - **App ID:** `teakadai.praveenjuge.game`, registered as "Tea Kadai".
 - **Installer certificate:** "3rd Party Mac Developer Installer: Juge Praveen", in the login keychain, valid until 14 November 2027.
 - **Provisioning profile:** "Tea Kadai App Store" (Mac App Store Connect, with the Apple Distribution certificate in the keychain), saved at `~/Documents/Apple/TeaKadai_AppStore.provisionprofile`, valid until August 2027.
-- **App record:** "Tea Kadai: Chennai Chai" (plain "Tea Kadai" is taken on the App Store), Apple ID 6834836627, SKU `tea-kadai`. The listing text, category, 4+ age rating, free pricing, "Data Not Collected" privacy answers, the [privacy page](https://tea-kadai.praveenjuge.com/privacy.html) and five screenshots from `docs/app-store/` are filled in.
+- **App record:** "Tea Kadai: Chennai Chai" (plain "Tea Kadai" is taken on the App Store), Apple ID 6834836627, SKU `tea-kadai`. The listing text, category, 4+ age rating, free pricing, "Data Not Collected" privacy answers, the [privacy page](https://tea-kadai.praveenjuge.com/privacy) and five screenshots from `docs/app-store/` are filled in.
 
 ## Each release, from CI
 
